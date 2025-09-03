@@ -1,0 +1,32 @@
+# Firebase Admin Key
+config/firebase-admin-key.json
+*.json
+# Node
+node_modules/
+npm-debug.log
+yarn.lock
+package-lock.json
+
+# Build
+dist/
+build/
+out/
+
+# Java
+*.class
+*.jar
+*.war
+*.log
+target/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
